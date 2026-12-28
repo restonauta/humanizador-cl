@@ -35,7 +35,7 @@ Entrega el texto final y una lista corta de cambios. Si pides "solo el texto", t
 ## Instalación
 
 ```bash
-git clone <url-del-repo> ~/.claude/skills/humanizador-cl
+git clone https://github.com/restonauta/humanizador-cl.git ~/.claude/skills/humanizador-cl
 ```
 
 Para actualizar: `git -C ~/.claude/skills/humanizador-cl pull`.
